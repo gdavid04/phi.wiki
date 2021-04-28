@@ -1,1 +1,1 @@
-Welcome to the phi wiki!
+- [Features](Features)
