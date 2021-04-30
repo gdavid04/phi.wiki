@@ -1,6 +1,7 @@
 # Tricks
 
 - Psion Wave
+- Shadow (Sequence)
 
 # Items
 
