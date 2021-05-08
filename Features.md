@@ -5,6 +5,7 @@
 
 # Operators
 
+- To Degrees/Radians
 - Split Vector
 
 # Other
