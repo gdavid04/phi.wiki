@@ -6,6 +6,8 @@
 # Operators
 
 - To Degrees/Radians
+- Multiply Accumulate
+- Vector Component Wise Multiply
 - Split Vector
 
 # Other
