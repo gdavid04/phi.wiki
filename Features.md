@@ -21,4 +21,6 @@
 
 # Items
 
-- Spell Magazine - a hot swappable alternative to CAD Sockets
+- Basic, Large, Huge Spell Magazine - hot swappable alternatives to CAD Sockets
+- Increased, Bulk Storage Spell Magazines - now with extra large vector storage
+- Smart Spell Magazine - makes loopcasting spells with spin chamber easier by automatically reselecting the first slot when loopcast ends
