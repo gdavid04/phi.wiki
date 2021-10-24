@@ -1,39 +1,58 @@
-# Tricks
+# Illusions
 
-- Psion Wave - creates a wave of psions that stuns magicians it hits
-- Shadow (Sequence) - casts a shadow over the target point or line
-- Caster Blink - teleports the caster in the given direction
-- Swap Blink - the two targets switch place
-- Conjure Marker - conjures a marker visible through walls to the caster and spells
-- Move Marker - moves a marker conjured by the caster
-- Early Evaluate - allows reordering tricks dynamically
+## Shadow
+### Trick: Shadow (Sequence)
+Casts a shadow over the target point or line
 
-# Selectors
+## Marker
+Marker related pieces have double the range of other pieces
+### Trick: Conjure Marker
+Conjures a marker visible through walls to the caster and spells
+### Trick: Move Marker
+Moves a marker conjured by the caster
+### Selector: Nearby Markers
 
-- Nearby Markers
+# Psionic energy manipulation
+### Trick: Psion Wave
+Creates a wave of psions that stuns magicians it hits
 
-# Operators
+# Teleportation
+### Trick: Caster Blink
+Teleports the caster in the given direction
+### Trick: Swap Blink
+The two targets switch place
 
-- To Degrees, Radians
-- Multiply Accumulate
-- Difference
-- Integer Divide + Modulus
-- Extract Digit
-- Vector Component Wise Multiply - SIMD capabilities for CAD cores!
-- Split Vector - a compact alternative to Extract X, Y, Z
-- Precise, Offset Raycast - gives exact hit position instead of block hit
-- Round Vector
-- Vector Floor, Ceil
-- Truncate Vector - limits the magnitude of a vector
-- Branch
+# Control flow
+### Trick: Early Evaluate
+Allows reordering tricks dynamically
+### Operator: Branch
+### Clockwise, Counterclockwise, Bidirectional, In-Out Connector
+A powerful way to move data around the spell grid
 
-# Other
+# Math
 
-- Clockwise, Counterclockwise, Bidirectional, In-Out Connector - a powerful way to move data around the spell grid
+## Number
+### Operator: To Degrees, Radians
+### Operator: Multiply Accumulate
+### Operator: Difference
+### Operator: Integer Divide + Modulus
+### Operator: Extract Digit
 
-# Items
+## Vector
+### Operator: Vector Component Wise Multiply
+### Operator: Split Vector
+### Operator: Round Vector
+### Operator: Vector Floor, Ceil
+### Operator: Truncate Vector
+Limits the magnitude of a vector
 
-- Basic, Large, Huge Spell Magazine - hot swappable alternatives to CAD Sockets
-- Increased, Bulk Storage Spell Magazines - now with extra large vector storage
-- Smart Spell Magazine - makes loopcasting spells with spin chamber easier by automatically reselecting the first slot when loopcast ends
-- Blood Converter - allows casting more powerful spells by doubling blood to psi conversion ratio
+# Magazines
+Hot swappable alternatives to CAD Sockets
+### Basic, Large, Huge Spell Magazine
+### Increased, Bulk Storage Spell Magazine
+Gives extra large vector storage
+### Smart Spell Magazine
+Makes loopcasting spells with spin chamber easier by automatically reselecting the first slot when loopcast ends
+
+# Blood Converter
+Allows casting more powerful spells by doubling blood to psi conversion ratio
