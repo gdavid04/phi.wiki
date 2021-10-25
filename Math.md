@@ -8,7 +8,9 @@
 ## Vector
 ### Operator: Vector Component Wise Multiply
 ### Operator: Split Vector
-complexity: number of components output
+stat | value
+--- | ---
+complexity | number of components output
 ### Operator: Round Vector
 ### Operator: Vector Floor, Ceil
 ### Operator: Truncate Vector
