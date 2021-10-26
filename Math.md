@@ -3,6 +3,7 @@
 ### Operator: Multiply Accumulate
 ### Operator: Difference
 ### Operator: Integer Divide + Modulus
+### Operator: Signum (Positive Zero)
 ### Operator: Extract Digit
 
 ## Vector
