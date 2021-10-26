@@ -12,7 +12,7 @@
 
 stat | value
 --- | ---
-complexity | number of components output
+complexity | number of components output (+ 1 when outputting more than 1 component)
 
 ### Operator: Round Vector
 ### Operator: Truncate Vector
