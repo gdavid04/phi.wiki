@@ -5,6 +5,14 @@ stat | value
 --- | ---
 complexity | 1  
 projection | 0
+
+### Trick: Reevaluate
+Repeats a trick / recalculates the result of a piece.
+
+stat | value
+--- | ---
+complexity | 1 + complexity of target
+any other stat | same as target
 ### Operator: Branch
 ### Clockwise, Counterclockwise, Bidirectional, In-Out Connector
 A powerful way to move data around the spell grid
