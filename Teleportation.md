@@ -7,7 +7,8 @@ potency | distance * 30
 cost | distance * 40
 
 ### Trick: Swap Blink
-The two targets switch place
+The two targets switch place  
+[Potency compared to Trick: Blink](https://www.geogebra.org/calculator/jcnxnt4m)
 
 stat | value
 --- | ---
