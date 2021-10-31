@@ -1,4 +1,5 @@
-Hot swappable alternatives to CAD Sockets
+Hot swappable alternatives to CAD Sockets  
+[Stat graph](https://www.geogebra.org/calculator/gqamkzrk)
 
 ### Basic, Large, Huge Spell Magazine
 
