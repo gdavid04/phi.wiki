@@ -3,7 +3,7 @@
 ### Operator: Multiply Accumulate
 ### Operator: Difference
 ### Operator: Integer Divide + Modulus
-### Operator: Signum (Positive Zero)
+### Operator: Signum (Positive, Negative Zero)
 ### Operator: Extract Digit
 
 ## Vector
@@ -19,3 +19,5 @@ complexity | number of components output (+ 1 when outputting more than 1 compon
 Removes the decimal places of the components of a vector
 ### Operator: Clamp Vector
 Limits the magnitude of a vector
+### Operator: Nearest Axial Vector
+Returns the axis-aligned vector (+/- X/Y/Z) the most similar to the specified direction vector
