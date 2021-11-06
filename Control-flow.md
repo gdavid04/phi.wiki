@@ -23,3 +23,12 @@ Clockwise Connector | 1
 Counterclockwise Connector | 1
 In-Out Connector | 1
 Bidirectional Connector | 0
+
+### Selector: Saved Vector Component, Trick: Save Vector Component
+Allows addressing the components of saved vectors individually  
+
+component | address
+--- | ---
+saved[n].x | n * 3
+saved[n].y | n * 3 + 1
+saved[n].z | n * 3 + 2
