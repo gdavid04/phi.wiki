@@ -11,3 +11,11 @@ stat | value
 --- | ---
 potency | speed * frequency^1.2 * distance
 cost | speed * frequency^1.2 * distance
+
+### Trick: Psi Transfer
+Compresses psi into a projectile that recharges Magic Processing Units it hits
+
+stat | value
+--- | ---
+potency | power
+cost | power / 0.98 (efficiency)
