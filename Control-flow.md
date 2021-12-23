@@ -14,7 +14,7 @@ stat | value
 complexity | 1 + complexity of target
 any other stat | same as target
 ### Operator: Branch
-### Clockwise, Counterclockwise, Bidirectional, In-Out Connector
+### Clockwise, Counterclockwise, Bidirectional, In-Out, Bridge Connector
 A powerful way to move data around the spell grid
 
 piece | complexity
@@ -23,6 +23,7 @@ Clockwise Connector | 1
 Counterclockwise Connector | 1
 In-Out Connector | 1
 Bidirectional Connector | 0
+Bridge Connector | 1
 
 ### Selector: Saved Vector Component, Trick: Save Vector Component
 Allows addressing the components of saved vectors individually  
