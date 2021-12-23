@@ -5,6 +5,7 @@
 - [Math](Math)
 - [Control flow](Control-flow)
 - [Raycasting](Raycasting)
+- [Entity data](Entity-data)
 
 # CAD components
 - [Magazines](Magazines)
@@ -12,3 +13,4 @@
 
 # Machines
 - [Magic Processing Unit](Magic-Processing-Unit)
+- [Vector Storage Unit](Vector-Storage-Unit)
